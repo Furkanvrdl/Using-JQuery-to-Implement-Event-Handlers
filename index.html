@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Support Ticket Form</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="main.js" defer></script>
+
+  <style>
+    #btnSubmit:hover {
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <form id="ticketForm">
+    <label for="reqDate">Request Date:</label>
+    <input type="date" id="reqDate" name="reqDate"><br><br>
+
+    <label for="empID">Employee ID:</label>
+    <input type="text" id="empID" name="empID"><br><br>
+
+    <label for="fName">First Name:</label>
+    <input type="text" id="fName" name="fName"><br><br>
+
+    <label for="lName">Last Name:</label>
+    <input type="text" id="lName" name="lName"><br><br>
+
+    <label for="probDesc">Problem Description:</label><br>
+    <textarea id="probDesc" name="probDesc"></textarea><br><br>
+
+    <button type="button" id="btnSubmit">Submit</button>
+  </form>
+
+  <div id="message"></div>
+
+</body>
+</html>
